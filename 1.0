@@ -1,0 +1,152 @@
+export default function WeddingSitePrototype() {
+  const sections = [
+    { id: 'localizacao', label: 'Localização' },
+    { id: 'rsvp', label: 'Confirme sua presença' },
+    { id: 'presentes', label: 'Lista de presentes' },
+  ];
+
+  return (
+    <div className="min-h-screen bg-[#f6f1f6] text-white">
+      <header className="relative h-[85vh] min-h-[560px] overflow-hidden">
+        <div
+          className="absolute inset-0 bg-cover bg-center scale-105"
+          style={{
+            backgroundImage:
+              "url('https://images.unsplash.com/photo-1468327768560-75b778cbb551?auto=format&fit=crop&w=1600&q=80')",
+          }}
+        />
+        <div className="absolute inset-0 bg-black/20" />
+
+        <nav className="absolute top-0 left-0 right-0 z-20 flex items-center justify-end gap-6 px-6 py-5 text-sm md:px-10">
+          {sections.map((item) => (
+            <a
+              key={item.id}
+              href={`#${item.id}`}
+              className="transition hover:opacity-80"
+            >
+              {item.label}
+            </a>
+          ))}
+        </nav>
+
+        <div className="relative z-10 flex h-full flex-col items-center justify-center px-6 text-center">
+          <h1 className="text-5xl font-semibold tracking-tight md:text-7xl">
+            Pedro & Evellyn
+          </h1>
+          <p className="mt-3 text-lg tracking-[0.3em] text-white/90 md:text-xl">
+            26.09.2026
+          </p>
+        </div>
+      </header>
+
+      <section className="bg-[#8c8567] px-6 py-20 md:px-14 md:py-28">
+        <div className="mx-auto max-w-6xl">
+          <blockquote className="max-w-3xl text-4xl font-black uppercase leading-none md:text-6xl">
+            At last
+            <br />
+            My love has come along
+            <br />
+            My lonely days are over
+            <br />
+            And life is like a song
+          </blockquote>
+          <p className="mt-6 text-lg text-white/80">At Last, Etta James</p>
+        </div>
+      </section>
+
+      <section
+        id="localizacao"
+        className="bg-[#b198b0] px-6 py-16 text-white md:px-14 md:py-24"
+      >
+        <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-2 md:items-center">
+          <div>
+            <h2 className="text-4xl font-black leading-none md:text-5xl">
+              Onde vamos nos encontrar.
+            </h2>
+            <p className="mt-5 max-w-xl text-base text-white/85 md:text-lg">
+              Chácara Paraíso dos Anjos - Rua Coelho Chaves, 200 - Aldeia dos
+              Camarás, Camaragibe - PE, 54792-055
+            </p>
+            <a
+              href="https://maps.google.com"
+              className="mt-8 inline-flex rounded-full bg-white px-5 py-3 text-sm font-medium text-[#7e7481] shadow-lg transition hover:scale-[1.02]"
+            >
+              Abrir no maps →
+            </a>
+          </div>
+
+          <div className="rounded-[2rem] bg-[#ece8f8] p-8 shadow-2xl">
+            <div className="flex h-[280px] items-center justify-center rounded-[1.5rem] border-2 border-dashed border-[#6c58ff]/25 bg-white/40">
+              <div className="text-center text-[#5d4fff]">
+                <div className="text-6xl">🔗</div>
+                <p className="mt-3 text-base font-medium">Mapa / link do local</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="rsvp"
+        className="bg-gradient-to-b from-[#a56ad9] via-[#d9c8e7] to-[#faf7fb] px-6 py-16 text-center md:px-14 md:py-24"
+      >
+        <div className="mx-auto max-w-5xl">
+          <h2 className="text-4xl font-black text-white md:text-6xl">
+            Confirme sua presença!
+          </h2>
+          <p className="mx-auto mt-4 max-w-3xl text-sm text-white/90 md:text-base">
+            Precisamos saber previamente quantas pessoas estarão na festa, então
+            você pode confirmar sua presença preenchendo o formulário abaixo.
+            Leva menos de 2 minutos!
+          </p>
+
+          <div className="mx-auto mt-10 max-w-4xl rounded-[2rem] bg-[#ece8f8] p-6 shadow-2xl">
+            <div className="flex min-h-[260px] items-center justify-center rounded-[1.5rem] bg-white/40">
+              <div className="text-center text-[#7c4bb5]">
+                <div className="text-6xl">📝</div>
+                <p className="mt-3 text-base font-medium">Área do formulário RSVP</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="presentes" className="bg-[#8c8567] px-6 py-16 md:px-14 md:py-24">
+        <div className="mx-auto max-w-4xl rounded-[1.75rem] bg-white p-5 text-[#2f2a26] shadow-2xl md:flex md:items-center md:gap-5">
+          <div className="mb-4 h-24 rounded-[1.2rem] bg-[radial-gradient(circle_at_center,_#2476b8_0,_#2476b8_18%,_transparent_19%),radial-gradient(circle_at_center,_#2476b8_0,_#2476b8_18%,_transparent_19%)] bg-[length:46px_46px] bg-[position:0_0,23px_23px] md:mb-0 md:w-40" />
+          <div className="flex-1">
+            <h3 className="text-xl font-black">Lista de presentes para os noivos</h3>
+            <p className="mt-2 text-sm text-[#5c5550] md:text-base">
+              Acesse a lista de presentes, escolha o que você quer comprar e
+              marque o item como reservado para evitar duplicidade.
+            </p>
+            <a href="#" className="mt-3 inline-block font-semibold underline underline-offset-4">
+              Acesse →
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#f7f2f5] px-6 py-16 text-[#282321] md:px-14 md:py-24">
+        <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-2">
+          <div>
+            <h3 className="text-2xl font-black">Uma palavrinha dos noivos</h3>
+            <p className="mt-4 text-sm leading-7 text-[#5f5753] md:text-base">
+              Aqui entra um texto pessoal de vocês, contando um pouco da história,
+              agradecendo a presença dos convidados e deixando o site com uma
+              cara mais íntima e especial.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-2xl font-black">Outras observações</h3>
+            <p className="mt-4 text-sm leading-7 text-[#5f5753] md:text-base">
+              Esse bloco pode receber dress code, horários, dicas de deslocamento,
+              informações sobre crianças, contatos e qualquer instrução útil para
+              o grande dia.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
